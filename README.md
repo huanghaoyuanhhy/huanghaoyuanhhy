@@ -5,7 +5,7 @@ I'm a software engineer at [Zilliz](https://zilliz.com), mostly working on data 
 #### Things I work on
 
 - [**zilliztech/milvus-backup**](https://github.com/zilliztech/milvus-backup) (`Go`) — Helping maintain the backup & restore tool for Milvus.
-- [**duckdb-milvus-backup**](https://github.com/huanghaoyuanhhy/duckdb-milvus-backup) (`Rust`) — A DuckDB extension for inspecting Milvus backups directly with SQL, without restoring first.
+- [**zilliztech/milvus-backup-duckdb-reader**](https://github.com/zilliztech/milvus-backup-duckdb-reader) (`Rust`) — A DuckDB extension for reading Milvus backups directly with SQL, without restoring first.
 - [**lyrebird**](https://github.com/huanghaoyuanhhy/lyrebird) (`Go`) — An experimental gateway exploring PostgreSQL and Elasticsearch protocol translation on top of Milvus.
 
 #### Elsewhere in open source
