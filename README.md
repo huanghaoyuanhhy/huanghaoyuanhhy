@@ -9,6 +9,7 @@ I'm a software engineer at [Zilliz](https://zilliz.com), mostly working on data 
 
 #### Side projects
 
+- [**tarn**](https://github.com/huanghaoyuanhhy/tarn) (`Rust`) — A stateless vector and scalar search engine for Apache Iceberg tables on object storage, with immutable sidecar ANN indexes.
 - [**lyrebird**](https://github.com/huanghaoyuanhhy/lyrebird) (`Go`) — An experimental gateway exploring PostgreSQL and Elasticsearch protocol translation on top of Milvus.
 
 #### Elsewhere in open source
